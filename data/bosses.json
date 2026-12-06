@@ -1,0 +1,3576 @@
+{
+  "sources": {
+    "hsr": "https://hsr.nanoka.cc/",
+    "zzz": "https://zzz.nanoka.cc/"
+  },
+  "bosses": {
+    "hsr": [
+      {
+        "id": "1003010",
+        "name": "실버메인 사관",
+        "en": "Silvermane Lieutenant",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1003010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1003010.webp"
+      },
+      {
+        "id": "1003011",
+        "name": "실버메인 사관(오류)",
+        "en": "Silvermane Lieutenant (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1003010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1003010.webp"
+      },
+      {
+        "id": "1003012",
+        "name": "실버메인 사관(완벽)",
+        "en": "Silvermane Lieutenant (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1003010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1003010.webp"
+      },
+      {
+        "id": "1003014",
+        "name": "던",
+        "en": "Dunn",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1003010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1003010.webp"
+      },
+      {
+        "id": "1004010",
+        "name": "쿠쿠리아",
+        "en": "Cocolia",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004010.webp"
+      },
+      {
+        "id": "1004011",
+        "name": "쿠쿠리아(완벽)",
+        "en": "Cocolia (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004010.webp"
+      },
+      {
+        "id": "1004013",
+        "name": "쿠쿠리아(환상)",
+        "en": "Cocolia (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004010.webp"
+      },
+      {
+        "id": "1004014",
+        "name": "매서운 바람의 환멸자",
+        "en": "Annihilator of Desolation Mistral",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004010.webp"
+      },
+      {
+        "id": "1004015",
+        "name": "토파즈(환상)",
+        "en": "Topaz Illusion",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004010.webp"
+      },
+      {
+        "id": "1004017",
+        "name": "쿠쿠리아(오염)",
+        "en": "Cocolia (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004010.webp"
+      },
+      {
+        "id": "1004020",
+        "name": "게파드",
+        "en": "Gepard",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004020.webp"
+      },
+      {
+        "id": "1004022",
+        "name": "게파드(완벽)",
+        "en": "Gepard (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004020.webp"
+      },
+      {
+        "id": "1004024",
+        "name": "게파드(환상)",
+        "en": "Gepard (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004020.webp"
+      },
+      {
+        "id": "1004030",
+        "name": "브로냐",
+        "en": "Bronya",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004030.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004030.webp"
+      },
+      {
+        "id": "1004031",
+        "name": "브로냐(완벽)",
+        "en": "Bronya (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004030.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004030.webp"
+      },
+      {
+        "id": "1004032",
+        "name": "브로냐(환상)",
+        "en": "Bronya (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1004030.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1004030.webp"
+      },
+      {
+        "id": "1005010",
+        "name": "쿠쿠리아, 허망의 어머니",
+        "en": "Cocolia, Mother of Deception",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1005010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1005010.webp"
+      },
+      {
+        "id": "1005013",
+        "name": "쿠쿠리아, 허망의 어머니(환상)",
+        "en": "Cocolia, Mother of Deception (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1005010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1005010.webp"
+      },
+      {
+        "id": "1005014",
+        "name": "매서운 바람의 환멸자•허망의 어머니",
+        "en": "Annihilator of Desolation Mistral: Mother of Deception",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1005010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1005010.webp"
+      },
+      {
+        "id": "1013010",
+        "name": "자동 기갑병•그리즐리",
+        "en": "Automaton Grizzly",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1013010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1013010.webp"
+      },
+      {
+        "id": "1013011",
+        "name": "자동 기갑병•그리즐리(오류)",
+        "en": "Automaton Grizzly (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1013010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1013010.webp"
+      },
+      {
+        "id": "1013012",
+        "name": "자동 기갑병•그리즐리(완벽)",
+        "en": "Automaton Grizzly (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1013010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1013010.webp"
+      },
+      {
+        "id": "1013020",
+        "name": "자동 기갑병•다이어울프",
+        "en": "Automaton Direwolf",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1013020.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1013020.webp"
+      },
+      {
+        "id": "1013021",
+        "name": "자동 기갑병•다이어울프(오류)",
+        "en": "Automaton Direwolf (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1013020.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1013020.webp"
+      },
+      {
+        "id": "1013022",
+        "name": "자동 기갑병•다이어울프(완벽)",
+        "en": "Automaton Direwolf (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1013020.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1013020.webp"
+      },
+      {
+        "id": "1014010",
+        "name": "스바로그",
+        "en": "Svarog",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1014010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1014010.webp"
+      },
+      {
+        "id": "1014011",
+        "name": "스바로그(완벽)",
+        "en": "Svarog (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1014010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1014010.webp"
+      },
+      {
+        "id": "1023010",
+        "name": "화염의 부랑자",
+        "en": "Searing Prowler",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1023010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1023010.webp"
+      },
+      {
+        "id": "1023011",
+        "name": "화염의 부랑자(오류)",
+        "en": "Searing Prowler (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1023010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1023010.webp"
+      },
+      {
+        "id": "1023020",
+        "name": "혹한의 부랑자",
+        "en": "Frigid Prowler",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1023020.webp"
+      },
+      {
+        "id": "1023021",
+        "name": "혹한의 부랑자(오류)",
+        "en": "Frigid Prowler (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1023020.webp"
+      },
+      {
+        "id": "1023022",
+        "name": "컴퍼니 팀장(환상)",
+        "en": "IPC Team Leader Illusion",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_1023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_1023020.webp"
+      },
+      {
+        "id": "2004010",
+        "name": "「스텔라론 헌터」 카프카",
+        "en": "Stellaron Hunter: Kafka",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004010.webp"
+      },
+      {
+        "id": "2004011",
+        "name": "「스텔라론 헌터」 카프카(완벽)",
+        "en": "Stellaron Hunter: Kafka (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004010.webp"
+      },
+      {
+        "id": "2004013",
+        "name": "「스텔라론 헌터」 카프카(환상)",
+        "en": "Stellaron Hunter: Kafka (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004010.webp"
+      },
+      {
+        "id": "2004014",
+        "name": "영혼을 사로잡는 지배자",
+        "en": "Soulhook Sovereign",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004010.webp"
+      },
+      {
+        "id": "2004020",
+        "name": "운기 효위(驍衛)•연경",
+        "en": "Cloud Knight Lieutenant: Yanqing",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004020.webp"
+      },
+      {
+        "id": "2004021",
+        "name": "운기군 효위•연경(완벽)",
+        "en": "Cloud Knight Lieutenant: Yanqing (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004020.webp"
+      },
+      {
+        "id": "2004023",
+        "name": "운기군 효위•연경(환상)",
+        "en": "Cloud Knight Lieutenant: Yanqing (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004020.webp"
+      },
+      {
+        "id": "2004026",
+        "name": "운기 효위•연경(오염)",
+        "en": "Cloud Knight Lieutenant: Yanqing (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2004020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2004020.webp"
+      },
+      {
+        "id": "2005010",
+        "name": "폭주한 비소",
+        "en": "Maddened Feixiao",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2035010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2035010.webp"
+      },
+      {
+        "id": "2013010",
+        "name": "문지기 금 조각상",
+        "en": "Aurumaton Gatekeeper",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2013010.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2013010.webp"
+      },
+      {
+        "id": "2013011",
+        "name": "문지기 금 조각상(오류)",
+        "en": "Aurumaton Gatekeeper (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2013010.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2013010.webp"
+      },
+      {
+        "id": "2013020",
+        "name": "금 조각상•저승사자",
+        "en": "Aurumaton Spectral Envoy",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2013020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2013020.webp"
+      },
+      {
+        "id": "2013021",
+        "name": "금 조각상•저승사자(오류)",
+        "en": "Aurumaton Spectral Envoy (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2013020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2013020.webp"
+      },
+      {
+        "id": "2013022",
+        "name": "정의의 사자(기계)",
+        "en": "Champion of Justice (Mechanical)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2013020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2013020.webp"
+      },
+      {
+        "id": "2023010",
+        "name": "「약왕의 비전」 조형자",
+        "en": "Disciples of Sanctus Medicus: Shape Shifter",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023010.webp",
+        "weaknesses": [
+          "Ice",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023010.webp"
+      },
+      {
+        "id": "2023011",
+        "name": "「약왕의 비전」 조형자(오류)",
+        "en": "Disciples of Sanctus Medicus: Shape Shifter (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023010.webp",
+        "weaknesses": [
+          "Ice",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023010.webp"
+      },
+      {
+        "id": "2023012",
+        "name": "선인 동자",
+        "en": "Celestial Cherub",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023010.webp"
+      },
+      {
+        "id": "2023020",
+        "name": "풍요의 요수•장우",
+        "en": "Abundance Sprite: Malefic Ape",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023020.webp"
+      },
+      {
+        "id": "2023021",
+        "name": "풍요의 요수•장우(오류)",
+        "en": "Abundance Sprite: Malefic Ape (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023020.webp"
+      },
+      {
+        "id": "2023030",
+        "name": "승로천인",
+        "en": "The Ascended",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023030.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023030.webp"
+      },
+      {
+        "id": "2023031",
+        "name": "승로천인(오류)",
+        "en": "The Ascended (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023030.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023030.webp"
+      },
+      {
+        "id": "2023032",
+        "name": "선인 천녀",
+        "en": "Celestial Maiden",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2023030.webp",
+        "weaknesses": [
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2023030.webp"
+      },
+      {
+        "id": "2024010",
+        "name": "풍요 현록",
+        "en": "Abundant Ebon Deer",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2024010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2024010.webp"
+      },
+      {
+        "id": "2024011",
+        "name": "풍요 현록(완벽)",
+        "en": "Abundant Ebon Deer (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2024010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2024010.webp"
+      },
+      {
+        "id": "2024013",
+        "name": "풍요 현록(환상)",
+        "en": "Abundant Ebon Deer (Illusion)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2024010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2024010.webp"
+      },
+      {
+        "id": "2024016",
+        "name": "황혼을 모르는 불로선",
+        "en": "Unwaning Ageless Immortal",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2024010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2024010.webp"
+      },
+      {
+        "id": "2024020",
+        "name": "부연",
+        "en": "Cirrus",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2024020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_2024020.webp"
+      },
+      {
+        "id": "2024021",
+        "name": "부연(완벽)",
+        "en": "Cirrus (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2024020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_2024020.webp"
+      },
+      {
+        "id": "2033010",
+        "name": "포효의 영구(靈柩)",
+        "en": "Howling Casket",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2033010.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2033010.webp"
+      },
+      {
+        "id": "2033011",
+        "name": "포효의 영구(오류)",
+        "en": "Howling Casket (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2033010.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2033010.webp"
+      },
+      {
+        "id": "2033020",
+        "name": "식월 심수&「비소」의 그림자",
+        "en": "Ecliptic Inner Beast & Shadow of \"Feixiao\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2033020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_2033020.webp"
+      },
+      {
+        "id": "2033022",
+        "name": "마음을 미혹하는 식심수",
+        "en": "Sanerot Hearteater",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2033020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_2033020.webp"
+      },
+      {
+        "id": "2034010",
+        "name": "보리인 수장•호뢰",
+        "en": "Borisin Warhead: Hoolay",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2034010.webp"
+      },
+      {
+        "id": "2034012",
+        "name": "보리인 수장•호뢰(완벽)",
+        "en": "Borisin Warhead: Hoolay (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2034010.webp"
+      },
+      {
+        "id": "2034014",
+        "name": "질풍신뢰의 늑대 주인",
+        "en": "Fulminating Wolflord",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2034010.webp"
+      },
+      {
+        "id": "2034015",
+        "name": "보리인 수장•호뢰(오염)",
+        "en": "Borisin Warhead: Hoolay (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2034010.webp"
+      },
+      {
+        "id": "2035010",
+        "name": "「비소」의 그림자",
+        "en": "Shadow of \"Feixiao\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2033020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2033020.webp"
+      },
+      {
+        "id": "2035012",
+        "name": "업화에 잠식된 그림자 장군",
+        "en": "Hellcharred Shadow General",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_2033020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_2033020.webp"
+      },
+      {
+        "id": "3003010",
+        "name": "나쁜꿈 극단의 오버쿡",
+        "en": "Dreamjolt Troupe's Beyond Overcooked",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003010.webp"
+      },
+      {
+        "id": "3003011",
+        "name": "나쁜꿈 극단의 오버쿡(투영)",
+        "en": "Dreamjolt Troupe's Beyond Overcooked (Projection)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003010.webp"
+      },
+      {
+        "id": "3003012",
+        "name": "나쁜꿈 극단의 오버쿡(오류)",
+        "en": "Dreamjolt Troupe's Beyond Overcooked (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003010.webp"
+      },
+      {
+        "id": "3003013",
+        "name": "나나교무진의 조화 교수나나",
+        "en": "Banacademic Office's Charmony BananAdvisor",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003013.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003013.webp"
+      },
+      {
+        "id": "3003016",
+        "name": "나나교무진의 조화 교수나나(완벽)",
+        "en": "Banacademic Office's Charmony BananAdvisor (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003013.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003013.webp"
+      },
+      {
+        "id": "3003017",
+        "name": "분노의 스코트",
+        "en": "Wrathful Skott",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003017.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003017.webp"
+      },
+      {
+        "id": "3003018",
+        "name": "분노의 스코트(오염)",
+        "en": "Wrathful Skott (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003017.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003017.webp"
+      },
+      {
+        "id": "3003020",
+        "name": "나쁜꿈 극단의 스위트 고릴라",
+        "en": "Dreamjolt Troupe's Sweet Gorilla",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003020.webp"
+      },
+      {
+        "id": "3003021",
+        "name": "나쁜꿈 극단의 스위트 고릴라(투영)",
+        "en": "Dreamjolt Troupe's Sweet Gorilla (Projection)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003020.webp"
+      },
+      {
+        "id": "3003022",
+        "name": "나쁜꿈 극단의 스위트 고릴라(오류)",
+        "en": "Dreamjolt Troupe's Sweet Gorilla (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003020.webp"
+      },
+      {
+        "id": "3003030",
+        "name": "「새장에 갇힌 과거」",
+        "en": "\"Past Confined and Caged\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003030.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003030.webp"
+      },
+      {
+        "id": "3003032",
+        "name": "「새장에 갇힌 과거」(오류)",
+        "en": "\"Past Confined and Caged\" (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003030.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003030.webp"
+      },
+      {
+        "id": "3003033",
+        "name": "「새장에 갇힌 과거」(완벽)",
+        "en": "\"Past Confined and Caged\" (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003030.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003030.webp"
+      },
+      {
+        "id": "3003034",
+        "name": "벌크 영웅왕",
+        "en": "Knockoff King of Heroes",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003030.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003030.webp"
+      },
+      {
+        "id": "3003040",
+        "name": "「같은 음률의 미래」",
+        "en": "\"Tomorrow in Harmonious Chords\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003040.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003040.webp"
+      },
+      {
+        "id": "3003042",
+        "name": "「같은 음률의 미래」(오류)",
+        "en": "\"Tomorrow in Harmonious Chords\" (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003040.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003040.webp"
+      },
+      {
+        "id": "3003043",
+        "name": "「같은 음률의 미래」(완벽)",
+        "en": "\"Tomorrow in Harmonious Chords\" (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003040.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003040.webp"
+      },
+      {
+        "id": "3003050",
+        "name": "「축제에 취한 현재」",
+        "en": "\"Present Inebriated in Revelry\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003050.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003050.webp"
+      },
+      {
+        "id": "3003052",
+        "name": "「축제에 취한 현재」(오류)",
+        "en": "\"Present Inebriated in Revelry\" (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003050.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003050.webp"
+      },
+      {
+        "id": "3003053",
+        "name": "「축제에 취한 현재」(완벽)",
+        "en": "\"Present Inebriated in Revelry\" (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3003050.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3003050.webp"
+      },
+      {
+        "id": "3004010",
+        "name": "과거, 현재, 영원히 존재하는 연극",
+        "en": "The Past, Present, and Eternal Show",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004010.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_3004010.webp"
+      },
+      {
+        "id": "3004011",
+        "name": "과거, 현재, 영원히 존재하는 연극(완벽)",
+        "en": "The Past, Present, and Eternal Show (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004010.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_3004010.webp"
+      },
+      {
+        "id": "3004020",
+        "name": "기묘한 숲속의 나나교무진",
+        "en": "Wonder Forest's Banacademic Office Staff",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004020.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3004020.webp"
+      },
+      {
+        "id": "3004021",
+        "name": "초조나나한 원숭이 트릭",
+        "en": "Blaznana Monkey Trick",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_3004020.webp"
+      },
+      {
+        "id": "3004022",
+        "name": "기묘한 숲속의 나나교무진(완벽)",
+        "en": "Wonder Forest's Banacademic Office Staff (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_3004020.webp"
+      },
+      {
+        "id": "3004023",
+        "name": "천의 얼굴 스코트",
+        "en": "Thousand-Faced Skott",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004023.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3004023.webp"
+      },
+      {
+        "id": "3004024",
+        "name": "천의 얼굴 스코트(오염)",
+        "en": "Thousand-Faced Skott (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3004023.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3004023.webp"
+      },
+      {
+        "id": "3013010",
+        "name": "기억의 영역 밈 「사그라진 분노의 껍데기」",
+        "en": "Memory Zone Meme \"Shell of Faded Rage\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3013010.webp",
+        "weaknesses": [
+          "Thunder",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3013010.webp"
+      },
+      {
+        "id": "3013013",
+        "name": "기억의 영역 밈 「사그라진 분노의 껍데기」(오류)",
+        "en": "Memory Zone Meme \"Shell of Faded Rage\" (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3013010.webp",
+        "weaknesses": [
+          "Thunder",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3013010.webp"
+      },
+      {
+        "id": "3014020",
+        "name": "기억의 영역 밈 「무엇이 죽음으로 향하는가」",
+        "en": "Memory Zone Meme \"Something Unto Death\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3014020.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3014020.webp"
+      },
+      {
+        "id": "3014021",
+        "name": "기억의 영역 밈 「무엇이 죽음으로 향하는가」(투영)",
+        "en": "Memory Zone Meme \"Something Unto Death\" (Projection)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3014020.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3014020.webp"
+      },
+      {
+        "id": "3014022",
+        "name": "기억의 영역 밈 「무엇이 죽음으로 향하는가」(완벽)",
+        "en": "Memory Zone Meme \"Something Unto Death\" (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3014020.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3014020.webp"
+      },
+      {
+        "id": "3024010",
+        "name": "아젠티",
+        "en": "Argenti",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024010.webp"
+      },
+      {
+        "id": "3024011",
+        "name": "아젠티(완벽)",
+        "en": "Argenti (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024010.webp"
+      },
+      {
+        "id": "3024013",
+        "name": "고결한 은빛 기사",
+        "en": "Silver Knight of Virtuous Gallantry",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024010.webp"
+      },
+      {
+        "id": "3024020",
+        "name": "「스텔라론 헌터」 샘",
+        "en": "Stellaron Hunter: Sam",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024020.webp"
+      },
+      {
+        "id": "3024023",
+        "name": "「스텔라론 헌터」 샘(완벽)",
+        "en": "Stellaron Hunter: Sam (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024020.webp"
+      },
+      {
+        "id": "3024030",
+        "name": "죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난",
+        "en": "Harbinger of Death: Swarm Nightmare",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024030.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024030.webp"
+      },
+      {
+        "id": "3024033",
+        "name": "죽음을 시현하는 재앙의 근원: 악몽의 곤충 재난(완벽)",
+        "en": "Harbinger of Death: Swarm Nightmare (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024030.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3024030.webp"
+      },
+      {
+        "id": "3025010",
+        "name": "「하모니 성가대」 신주의 날",
+        "en": "\"Harmonious Choir\" The Great Septimus",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3025010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3025010.webp"
+      },
+      {
+        "id": "3025013",
+        "name": "만뢰 합주의 지휘자",
+        "en": "Cacophonic Conductor",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3025010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_3025010.webp"
+      },
+      {
+        "id": "4013010",
+        "name": "천벌의 집정관",
+        "en": "Furiae Praetor",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4013010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4013010.webp"
+      },
+      {
+        "id": "4013013",
+        "name": "천벌의 집정관(오류)",
+        "en": "Furiae Praetor (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4013010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4013010.webp"
+      },
+      {
+        "id": "4013014",
+        "name": "대검 수호자•함락의 선봉장",
+        "en": "Greatsword Guardian: Vanguard Wallbreaker",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4013010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4013010.webp"
+      },
+      {
+        "id": "4013016",
+        "name": "결속의 두 영웅•병기를 막는 백기사",
+        "en": "Synergy Duo: Ironclad White Guard",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4013010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4013010.webp"
+      },
+      {
+        "id": "4014010",
+        "name": "야만신, 미치광이 왕, 분쟁의 화신",
+        "en": "Savage God, Mad King, Incarnation of Strife",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014010.webp"
+      },
+      {
+        "id": "4014013",
+        "name": "전쟁이 끊이지 않는 상승군",
+        "en": "The Ravaged Unconquerable",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014010.webp"
+      },
+      {
+        "id": "4014015",
+        "name": "야만신, 미치광이 왕, 분쟁의 화신(완벽)",
+        "en": "Savage God, Mad King, Incarnation of Strife (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014010.webp"
+      },
+      {
+        "id": "4014016",
+        "name": "우승자, 아크로폴리스, 분쟁의 주인",
+        "en": "Victor, Acropolis, and Lord of Strife",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014010.webp"
+      },
+      {
+        "id": "4014018",
+        "name": "야만신, 미치광이 왕, 분쟁의 화신(오염)",
+        "en": "Savage God, Mad King, Incarnation of Strife (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014010.webp"
+      },
+      {
+        "id": "4014020",
+        "name": "하사자, 천군의 수장, 천벌의 창",
+        "en": "The Giver, Master of Legions, Lance of Fury",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_4014020.webp"
+      },
+      {
+        "id": "4014022",
+        "name": "하사자, 천군의 수장, 천벌의 창(완벽)",
+        "en": "The Giver, Master of Legions, Lance of Fury (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_4014020.webp"
+      },
+      {
+        "id": "4014023",
+        "name": "천벌의 창, 마이데이모스",
+        "en": "Mydeimos, Lance of Fury",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_4014020.webp"
+      },
+      {
+        "id": "4014030",
+        "name": "저승의 인도자, 죽음의 용 잔해, 폴룩스",
+        "en": "Pollux, Netherwing Husk, Ferry of Souls",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014030.webp",
+        "weaknesses": [
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014030.webp"
+      },
+      {
+        "id": "4014031",
+        "name": "저승의 인도자, 죽음의 용 잔해, 폴룩스(완벽)",
+        "en": "Pollux, Netherwing Husk, Ferry of Souls (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014030.webp",
+        "weaknesses": [
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014030.webp"
+      },
+      {
+        "id": "4014033",
+        "name": "어둠의 손, 카스토리스",
+        "en": "Castorice, Hand of Shadow",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014030.webp",
+        "weaknesses": [
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014030.webp"
+      },
+      {
+        "id": "4014034",
+        "name": "육성이 부족한 카스토리스",
+        "en": "Underleveled Castorice",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014030.webp",
+        "weaknesses": [
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014030.webp"
+      },
+      {
+        "id": "4014035",
+        "name": "저승의 인도자, 죽음의 용 잔해, 폴룩스(오염)",
+        "en": "Pollux, Netherwing Husk, Ferry of Souls (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014030.webp",
+        "weaknesses": [
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014030.webp"
+      },
+      {
+        "id": "4014036",
+        "name": "부패한 뼈의 길잡이",
+        "en": "Guide of Withering and Decay",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4014030.webp",
+        "weaknesses": [
+          "Ice",
+          "Wind",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4014030.webp"
+      },
+      {
+        "id": "4015010",
+        "name": "지고, 태양, 천공의 화신",
+        "en": "Sublime, Radiant, Avatar of the Sky",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4015010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4015010.webp"
+      },
+      {
+        "id": "4015012",
+        "name": "이슈타르•훔바바-아퀼라",
+        "en": "Ishtar Huwawa Aquila",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4015010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4015010.webp"
+      },
+      {
+        "id": "4015020",
+        "name": "절멸자, 태양과 번개의 업과, 조석의 눈",
+        "en": "Decimator, Karma of Daythunder, Eye of Twilight",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4015020.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4015020.webp"
+      },
+      {
+        "id": "4015021",
+        "name": "조석의 눈, 히아킨티아",
+        "en": "Hyacinthia, Eye of Twilight",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4015020.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4015020.webp"
+      },
+      {
+        "id": "4023010",
+        "name": "정오의 그리핀",
+        "en": "Noontide Gryphon",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4023010.webp",
+        "weaknesses": [
+          "Physical",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4023010.webp"
+      },
+      {
+        "id": "4023011",
+        "name": "사자의 위세•불타는 태양의 날개 환수",
+        "en": "Earthshaker Leo: Solblaze Winged Beast",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4023010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4023010.webp"
+      },
+      {
+        "id": "4023013",
+        "name": "정오의 그리핀(오류)",
+        "en": "Noontide Gryphon (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4023010.webp",
+        "weaknesses": [
+          "Physical",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4023010.webp"
+      },
+      {
+        "id": "4023020",
+        "name": "달밤의 페가수스",
+        "en": "Moonlit Pegasus",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4023020.webp"
+      },
+      {
+        "id": "4033010",
+        "name": "검은 물결에 침식된 마물",
+        "en": "Black Tide's Corroded Daemon",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4033010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4033010.webp"
+      },
+      {
+        "id": "4033011",
+        "name": "마음을 갉아먹는 마물•솟구치는 혼탁의 부패자",
+        "en": "Corrupting Shadowfiend: Torrential Rotbringer",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4033010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4033010.webp"
+      },
+      {
+        "id": "4033020",
+        "name": "검은 물결 투사",
+        "en": "Black Tide's Champion",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4033020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4033020.webp"
+      },
+      {
+        "id": "4033021",
+        "name": "결속의 두 영웅•피를 나누는 흑투사",
+        "en": "Synergy Duo: Bloodbound Dark Duelist",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4033020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4033020.webp"
+      },
+      {
+        "id": "4033024",
+        "name": "검은 물결 투사(오류)",
+        "en": "Black Tide's Champion (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4033020.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4033020.webp"
+      },
+      {
+        "id": "4033030",
+        "name": "검은 태양의 그리핀",
+        "en": "Dark Sun Gryphon",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4033030.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4033030.webp"
+      },
+      {
+        "id": "4034010",
+        "name": "암흑의 검, 불을 훔치는 자",
+        "en": "Flame Reaver of the Deepest Dark",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4034010.webp"
+      },
+      {
+        "id": "4034011",
+        "name": "???",
+        "en": "???",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4034010.webp"
+      },
+      {
+        "id": "4034012",
+        "name": "「검은 망토 마왕」",
+        "en": "\"Black Cloak Demon King\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4034010.webp"
+      },
+      {
+        "id": "4034013",
+        "name": "종말의 기로에 있는 불을 훔치는 자",
+        "en": "Flame Reaver of Doomsday Led Astray",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4034010.webp"
+      },
+      {
+        "id": "4034015",
+        "name": "「여명과의 무연」 카오스라나",
+        "en": "Dawn-Denied Khaslana",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034015.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4034015.webp"
+      },
+      {
+        "id": "4034019",
+        "name": "암흑의 검, 불을 훔치는 자(오염)",
+        "en": "Flame Reaver of the Deepest Dark (Corrupted)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4034010.webp"
+      },
+      {
+        "id": "4034020",
+        "name": "파멸의 용기, 카오스라나",
+        "en": "Vessel of the Destruction, Khaslana",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4034020.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_4034020.webp"
+      },
+      {
+        "id": "4035010",
+        "name": "반조물주, 넘치는 증오",
+        "en": "Anti-Creator, Hatred Inundate",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4035010.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4035010.webp"
+      },
+      {
+        "id": "4035020",
+        "name": "아이언툼, 안티 누스, 영지의 장례",
+        "en": "Irontomb, Anti-Nous, Funeral of Gnosis",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4035020.webp",
+        "weaknesses": [
+          "Ice",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4035020.webp"
+      },
+      {
+        "id": "4043010",
+        "name": "헤르타 #오류 모델",
+        "en": "Herta #ErrorModel",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4043010.webp",
+        "weaknesses": [
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4043010.webp"
+      },
+      {
+        "id": "4044010",
+        "name": "첫 번째 지니어스, 엔텔레키, 잔다르",
+        "en": "First Genius, Entelechy, Zandar",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4044010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4044010.webp"
+      },
+      {
+        "id": "4053010",
+        "name": "파도 부인",
+        "en": "Lady of Crashing Waves",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4053010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4053010.webp"
+      },
+      {
+        "id": "4053011",
+        "name": "애가의 세이렌•무정하고 탐욕스러운 심해의 세이렌",
+        "en": "Elegy Siren: Insatiable Leviathan",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4053010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4053010.webp"
+      },
+      {
+        "id": "4053014",
+        "name": "파도 부인(오류)",
+        "en": "Lady of Crashing Waves (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4053010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4053010.webp"
+      },
+      {
+        "id": "4053020",
+        "name": "태풍의 어머니",
+        "en": "Cyclonic Swarm Mother",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4053020.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4053020.webp"
+      },
+      {
+        "id": "4063010",
+        "name": "황금 피 기억 정령•날개 뱀 형태",
+        "en": "Ichor Memosprite: Winged Serpent",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4063010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4063010.webp"
+      },
+      {
+        "id": "4063011",
+        "name": "황금 피 기억 정령•날개 뱀 형태(오류)",
+        "en": "Ichor Memosprite: Winged Serpent (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4063010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4063010.webp"
+      },
+      {
+        "id": "4063012",
+        "name": "리벤저 전대•날개 뱀 형태",
+        "en": "Avenger Squadron: Winged Serpent",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4063010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4063010.webp"
+      },
+      {
+        "id": "4064010",
+        "name": "황금 피 기억 정령•망각을 재정하는 형태",
+        "en": "Ichor Memosprite: Judge of Oblivion",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4064010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4064010.webp"
+      },
+      {
+        "id": "4064011",
+        "name": "황금 피 기억 정령•망각을 재정하는 형태(완벽)",
+        "en": "Ichor Memosprite: Judge of Oblivion (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4064010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4064010.webp"
+      },
+      {
+        "id": "4064012",
+        "name": "길 잃은 심연의 판정자",
+        "en": "Arbiter of the Lost Abyss",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_4064010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_4064010.webp"
+      },
+      {
+        "id": "5013010",
+        "name": "로큰롤 매니악",
+        "en": "Rocking Rebel",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013010.webp"
+      },
+      {
+        "id": "5013011",
+        "name": "공원파 부두목, 코스타이드",
+        "en": "Synwish Syndicate's Underboss, Caustide",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013011.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013011.webp"
+      },
+      {
+        "id": "5013012",
+        "name": "로큰롤 매니악(오류)",
+        "en": "Rocking Rebel (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013010.webp"
+      },
+      {
+        "id": "5013013",
+        "name": "근접 사역마",
+        "en": "Melee Familiar",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013010.webp"
+      },
+      {
+        "id": "5013030",
+        "name": "화판 공작새",
+        "en": "Canvas Peacock",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013030.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_5013030.webp"
+      },
+      {
+        "id": "5013031",
+        "name": "화판 공작새(오류)",
+        "en": "Canvas Peacock (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013030.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_5013030.webp"
+      },
+      {
+        "id": "5013032",
+        "name": "마법 사역마",
+        "en": "Magic Familiar",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013030.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_5013030.webp"
+      },
+      {
+        "id": "5013040",
+        "name": "데이브레이크 스쿼드•아주르윙",
+        "en": "Daybreak Squadron: Azurewing",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013040.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013040.webp"
+      },
+      {
+        "id": "5013050",
+        "name": "데이브레이크 스쿼드•블레이즈위버",
+        "en": "Daybreak Squadron: Blazeweaver",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013050.webp",
+        "weaknesses": [
+          "Physical",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013050.webp"
+      },
+      {
+        "id": "5013060",
+        "name": "데이브레이크 스쿼드•던랜스",
+        "en": "Daybreak Squadron: Dawnlance",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013060.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013060.webp"
+      },
+      {
+        "id": "5013070",
+        "name": "데이브레이크 스쿼드•신더본",
+        "en": "Daybreak Squadron: Cinderborne",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5013070.webp",
+        "weaknesses": [
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5013070.webp"
+      },
+      {
+        "id": "5013090",
+        "name": "데이브레이크 스쿼드",
+        "en": "Daybreak Squadron",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_Unknown.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_Unknown.webp"
+      },
+      {
+        "id": "5014010",
+        "name": "스파키 축제@Official",
+        "en": "@SparxiConOfficial",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014010.webp",
+        "weaknesses": [
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014010.webp"
+      },
+      {
+        "id": "5014011",
+        "name": "방송 어시스턴트",
+        "en": "Live Stream Assistant",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014011.webp",
+        "weaknesses": [
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014011.webp"
+      },
+      {
+        "id": "5014014",
+        "name": "모두의 이목을 끄는 슈퍼 아이돌",
+        "en": "Super Idol: Center of Attention",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014010.webp"
+      },
+      {
+        "id": "5014015",
+        "name": "스파키 축제@Official(완벽)",
+        "en": "@SparxiConOfficial (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014010.webp",
+        "weaknesses": [
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014010.webp"
+      },
+      {
+        "id": "5014020",
+        "name": "합금 메카아머•폼폼킹",
+        "en": "Alloy Mechatron: King Pom-Pom",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014020.webp"
+      },
+      {
+        "id": "5014022",
+        "name": "환조 최상위 포식자",
+        "en": "Imagenae Apex Depredator",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014020.webp"
+      },
+      {
+        "id": "5014024",
+        "name": "고생이 많은 차장님",
+        "en": "The Long-Suffering Conductor",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014020.webp"
+      },
+      {
+        "id": "5014030",
+        "name": "창시의 화가, 무라타 그래피아",
+        "en": "Murata Graphia, Founding Artist",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5014030.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5014030.webp"
+      },
+      {
+        "id": "5023010",
+        "name": "낙변화천인",
+        "en": "Joy Ascendant",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023010.webp"
+      },
+      {
+        "id": "5023011",
+        "name": "낙변화천인•시(始)",
+        "en": "Joy Ascendant: Prelude",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023010.webp"
+      },
+      {
+        "id": "5023012",
+        "name": "낙변화천인•종(終)",
+        "en": "Joy Ascendant: Finale",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023010.webp"
+      },
+      {
+        "id": "5023013",
+        "name": "낙변화천인(오류)",
+        "en": "Joy Ascendant (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023010.webp"
+      },
+      {
+        "id": "5023014",
+        "name": "낙변화천인•시(始)(오류)",
+        "en": "Joy Ascendant: Prelude (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023010.webp"
+      },
+      {
+        "id": "5023015",
+        "name": "낙변화천인•종(終)(오류)",
+        "en": "Joy Ascendant: Finale (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023010.webp"
+      },
+      {
+        "id": "5023020",
+        "name": "포식의 신의 후예",
+        "en": "God-Devourer Offspring",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023020.webp"
+      },
+      {
+        "id": "5023022",
+        "name": "포식의 신의 후예(오류)",
+        "en": "God-Devourer Offspring (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5023020.webp"
+      },
+      {
+        "id": "5024010",
+        "name": "뒤틀린 극락•악원연화주",
+        "en": "Paramount Bliss Inverted: Illwish Archlotus",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5024010.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5024010.webp"
+      },
+      {
+        "id": "5024013",
+        "name": "뒤틀린 극락•악원연화주(완벽)",
+        "en": "Paramount Bliss Inverted: Illwish Archlotus (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5024010.webp",
+        "weaknesses": [
+          "Physical",
+          "Thunder",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5024010.webp"
+      },
+      {
+        "id": "5033010",
+        "name": "연수 근원체",
+        "en": "Depth Crawler Protoplasm",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5033010.webp",
+        "weaknesses": [
+          "Fire",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5033010.webp"
+      },
+      {
+        "id": "5034010",
+        "name": "타락한 신의 피•야불리",
+        "en": "Blood of the Fallen God: Yabuli",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5034010.webp",
+        "weaknesses": [
+          "Ice",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5034010.webp"
+      },
+      {
+        "id": "5035010",
+        "name": "탐환의 신의 머리",
+        "en": "Divine Skull of Indulgence",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5035010.webp",
+        "weaknesses": [
+          "Physical",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5035010.webp"
+      },
+      {
+        "id": "5035020",
+        "name": "「철학의 태아」 광기",
+        "en": "\"Embryo of Philosophy\" Madness",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5035020.webp",
+        "weaknesses": [
+          "Physical",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_5035020.webp"
+      },
+      {
+        "id": "8003010",
+        "name": "외우주의 얼음",
+        "en": "Ice Out of Space",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003010.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003010.webp"
+      },
+      {
+        "id": "8003011",
+        "name": "외우주의 얼음(오류)",
+        "en": "Ice Out of Space (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003010.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003010.webp"
+      },
+      {
+        "id": "8003020",
+        "name": "외우주의 화염",
+        "en": "Blaze Out of Space",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003020.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003020.webp"
+      },
+      {
+        "id": "8003021",
+        "name": "외우주의 화염(오류)",
+        "en": "Blaze Out of Space (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003020.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003020.webp"
+      },
+      {
+        "id": "8003030",
+        "name": "수호자의 그림자",
+        "en": "Guardian Shadow",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003030.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003030.webp"
+      },
+      {
+        "id": "8003031",
+        "name": "수호자의 그림자(오류)",
+        "en": "Guardian Shadow (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003030.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003030.webp"
+      },
+      {
+        "id": "8003040",
+        "name": "잠식자의 그림자",
+        "en": "Decaying Shadow",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003040.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003040.webp"
+      },
+      {
+        "id": "8003041",
+        "name": "잠식자의 그림자(오류)",
+        "en": "Decaying Shadow (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003040.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003040.webp"
+      },
+      {
+        "id": "8003050",
+        "name": "바람 소환사",
+        "en": "Stormbringer",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003050.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003050.webp"
+      },
+      {
+        "id": "8003051",
+        "name": "바람 소환사(오류)",
+        "en": "Stormbringer (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8003050.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8003050.webp"
+      },
+      {
+        "id": "8003060",
+        "name": "허구 집합체",
+        "en": "Fictional Ensemble",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_Unknown.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/hsr/Monster_Unknown.webp"
+      },
+      {
+        "id": "8013010",
+        "name": "허졸•유린자",
+        "en": "Voidranger: Trampler",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8013010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8013010.webp"
+      },
+      {
+        "id": "8013011",
+        "name": "허졸•유린자(오류)",
+        "en": "Voidranger: Trampler (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8013010.webp",
+        "weaknesses": [
+          "Physical",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8013010.webp"
+      },
+      {
+        "id": "8013141",
+        "name": "반물질 엔진",
+        "en": "Antimatter Engine",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/BossIconTemporary.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire"
+        ],
+        "localImage": "assets/bosses/hsr/BossIconTemporary.webp"
+      },
+      {
+        "id": "8015010",
+        "name": "종말 괴수",
+        "en": "Doomsday Beast",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015010.webp"
+      },
+      {
+        "id": "8015012",
+        "name": "행성을 말살하는 괴수",
+        "en": "Starbane Doombringer",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015010.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Ice",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015010.webp"
+      },
+      {
+        "id": "8015020",
+        "name": "불사의 열매•팬틸리아",
+        "en": "Phantylia the Undying",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015020.webp",
+        "weaknesses": [
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015020.webp"
+      },
+      {
+        "id": "8015022",
+        "name": "기회를 노리는 선동자",
+        "en": "Opportunistic Provocateur",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015020.webp",
+        "weaknesses": [
+          "Fire",
+          "Thunder",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015020.webp"
+      },
+      {
+        "id": "8015030",
+        "name": "만색회공의 주인, 아삿 프라마드",
+        "en": "Lord of Saṃvartasthāyi, Asat Pramad",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015030.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015030.webp"
+      },
+      {
+        "id": "8015040",
+        "name": "만색회공의 주인, 아삿 프라마드•「주」",
+        "en": "Lord of Saṃvartasthāyi, Asat Pramad: \"Existence\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015040.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015040.webp"
+      },
+      {
+        "id": "8015050",
+        "name": "만색회공의 주인, 아삿 프라마드•「괴」",
+        "en": "Lord of Saṃvartasthāyi, Asat Pramad: \"Decay\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8015050.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8015050.webp"
+      },
+      {
+        "id": "8024010",
+        "name": "곤충 떼•완전체 칩충(완벽)",
+        "en": "Swarm: True Sting (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8024010.webp",
+        "weaknesses": [
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8024010.webp"
+      },
+      {
+        "id": "8024011",
+        "name": "곤충 떼•완전체 칩충",
+        "en": "Swarm: True Sting",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8024010.webp",
+        "weaknesses": [
+          "Ice",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8024010.webp"
+      },
+      {
+        "id": "8025010",
+        "name": "쇄성의 왕충•스카라카바즈(모조)",
+        "en": "Starcrusher Swarm King: Skaracabaz (Synthetic)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8025010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8025010.webp"
+      },
+      {
+        "id": "8025011",
+        "name": "별을 삼키는 거대한 곤충",
+        "en": "Sky-Shrouding Stardevourer Swarm",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8025010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Quantum",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8025010.webp"
+      },
+      {
+        "id": "8033010",
+        "name": "베테랑 직원•팀장",
+        "en": "Senior Staff: Team Leader",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8033010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8033010.webp"
+      },
+      {
+        "id": "8033011",
+        "name": "베테랑 직원•팀장(오류)",
+        "en": "Senior Staff: Team Leader (Bug)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8033010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Imaginary"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8033010.webp"
+      },
+      {
+        "id": "8033020",
+        "name": "「등대」",
+        "en": "Lighthouse",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8033020.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Quantum"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8033020.webp"
+      },
+      {
+        "id": "8034010",
+        "name": "「10인의 스톤하트」 모략의 사금",
+        "en": "Ten Stonehearts: Aventurine of Stratagems",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8034010.webp"
+      },
+      {
+        "id": "8034011",
+        "name": "「10인의 스톤하트」 모략의 사금(완벽)",
+        "en": "Ten Stonehearts: Aventurine of Stratagems (Complete)",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Thunder"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8034010.webp"
+      },
+      {
+        "id": "8034012",
+        "name": "모든 것을 건 도박꾼",
+        "en": "Daring Diceroller",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8034010.webp",
+        "weaknesses": [
+          "Physical",
+          "Ice",
+          "Thunder",
+          "Wind"
+        ],
+        "localImage": "assets/bosses/hsr/Monster_8034010.webp"
+      }
+    ],
+    "zzz": [
+      {
+        "id": "30003",
+        "name": "록스프링",
+        "en": "Lockspring",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_BlackMazingerGoldenBomb.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_BlackMazingerGoldenBomb.webp"
+      },
+      {
+        "id": "30004",
+        "name": "그레텔",
+        "en": "Greta",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_BoringMachine.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_BoringMachine.webp"
+      },
+      {
+        "id": "30005",
+        "name": "한스",
+        "en": "Hans",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MaterialHandler.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MaterialHandler.webp"
+      },
+      {
+        "id": "30006",
+        "name": "프라이데이",
+        "en": "Friday",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_PileDriver.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_PileDriver.webp"
+      },
+      {
+        "id": "30007",
+        "name": "죽음의 도살자",
+        "en": "Dead End Butcher",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_CottusGrey.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_CottusGrey.webp"
+      },
+      {
+        "id": "30008",
+        "name": "「티폰·챌린저」",
+        "en": "Typhon Challenger",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MetalGorilla.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MetalGorilla.webp"
+      },
+      {
+        "id": "30009",
+        "name": "미지의 복합 침식체",
+        "en": "Unknown Corruption Complex",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_ComplexCorrupted.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_ComplexCorrupted.webp"
+      },
+      {
+        "id": "30010",
+        "name": "마리오네트·검은 베일",
+        "en": "Black Veil Marionette",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_LampasBlackVeil.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_LampasBlackVeil.webp"
+      },
+      {
+        "id": "30011",
+        "name": "마리오네트·회색 베일",
+        "en": "Gray Veil Marionette",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_LampasGrayVeil.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_LampasGrayVeil.webp"
+      },
+      {
+        "id": "30012",
+        "name": "마리오네트·쌍둥이",
+        "en": "Twin Marionettes",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Marionette_Twins.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Marionette_Twins.webp"
+      },
+      {
+        "id": "30013",
+        "name": "미아즈마 워커·스콥스",
+        "en": "Miasma Walker - Scorpse",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Chelonethid.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Chelonethid.webp"
+      },
+      {
+        "id": "30014",
+        "name": "염원의 피날레·아리아",
+        "en": "Wishful Finale - Aria",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_PinkBowTrooper.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_PinkBowTrooper.webp"
+      },
+      {
+        "id": "30015",
+        "name": "환영의 화살 유닛",
+        "en": "Mirage Archer Unit",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_ObsoleteAndroid.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_ObsoleteAndroid.webp"
+      },
+      {
+        "id": "30019",
+        "name": "횡포자",
+        "en": "Rampant Brute",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_DubiousHero.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_DubiousHero.webp"
+      },
+      {
+        "id": "30020",
+        "name": "도플갱어·제인",
+        "en": "Doppelganger - Jane",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_JaneBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_JaneBoss.webp"
+      },
+      {
+        "id": "30021",
+        "name": "「오버로드 침식체·폼페이」",
+        "en": "Corrupted Overlord - Pompey",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_TyrantPompey.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_TyrantPompey.webp"
+      },
+      {
+        "id": "30022",
+        "name": "제인 도",
+        "en": "Jane Doe",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_JaneDoe.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_JaneDoe.webp"
+      },
+      {
+        "id": "30023",
+        "name": "트라키안",
+        "en": "Thracian",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Thracian.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Thracian.webp"
+      },
+      {
+        "id": "30024",
+        "name": "새크리파이스·브랑그",
+        "en": "Sacrifice - Bringer",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_SacrificeBringer.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_SacrificeBringer.webp"
+      },
+      {
+        "id": "30026",
+        "name": "테러 랩터",
+        "en": "Terror Raptor",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_TerrorBird.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_TerrorBird.webp"
+      },
+      {
+        "id": "30027",
+        "name": "벌목기",
+        "en": "Lumberjack",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Harvester.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Harvester.webp"
+      },
+      {
+        "id": "30030",
+        "name": "암연 징벌자",
+        "en": "Abyssal Enforcer",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HugoVlad.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HugoVlad.webp"
+      },
+      {
+        "id": "30031",
+        "name": "팔리쿠스",
+        "en": "Palicus",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Hecate.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Hecate.webp"
+      },
+      {
+        "id": "30032",
+        "name": "제페토",
+        "en": "Geppetto",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Geppetto.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Geppetto.webp"
+      },
+      {
+        "id": "30033",
+        "name": "미아즈마 프리스트",
+        "en": "Miasma Priest",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MentorMevorakh.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MentorMevorakh.webp"
+      },
+      {
+        "id": "30034",
+        "name": "미아즈마 핀드·네임리스",
+        "en": "Miasmic Fiend - Unfathomable",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_NamelessOne.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_NamelessOne.webp"
+      },
+      {
+        "id": "30035",
+        "name": "새크리파이스·사악한 어릿광대",
+        "en": "Sacrifice - Heretic Jester",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HereticHunter.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HereticHunter.webp"
+      },
+      {
+        "id": "30036",
+        "name": "미아즈믹·「테러 랩터」",
+        "en": "Miasmic - Terror Raptor",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaTerrorBird.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaTerrorBird.webp"
+      },
+      {
+        "id": "30037",
+        "name": "「변절자」",
+        "en": "The Defector",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Isolde.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Isolde.webp"
+      },
+      {
+        "id": "30038",
+        "name": "「모독자」",
+        "en": "The Defiler",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_IsoldetheDefiler.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_IsoldetheDefiler.webp"
+      },
+      {
+        "id": "30039",
+        "name": "헤이토",
+        "en": "Haytor",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Hayyot.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Hayyot.webp"
+      },
+      {
+        "id": "30040",
+        "name": "꿈잡이·코마노 마나토",
+        "en": "Drowned Ideal - Komano Manato",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Norano.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Norano.webp"
+      },
+      {
+        "id": "30041",
+        "name": "방황하는 사냥꾼",
+        "en": "Wandering Hunter",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_WanderingHunter.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_WanderingHunter.webp"
+      },
+      {
+        "id": "30042",
+        "name": "악몽에 묶인 자·엽석연",
+        "en": "Ye Shiyuan the Thrall",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Awakener.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Awakener.webp"
+      },
+      {
+        "id": "30044",
+        "name": "새크리파이스·약속의 수호자",
+        "en": "Sacrifice - Covenant Guardian",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_CovenantGuardian.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_CovenantGuardian.webp"
+      },
+      {
+        "id": "30045",
+        "name": "미아즈믹·횡포자",
+        "en": "Miasmic - Rampant Brute",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaDubiousHero.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaDubiousHero.webp"
+      },
+      {
+        "id": "30046",
+        "name": "명 받은 자·「테러 랩터」",
+        "en": "The Decider - Terror Raptor",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_PorcelumeTerrorBird.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_PorcelumeTerrorBird.webp"
+      },
+      {
+        "id": "30047",
+        "name": "빛나는 맹세·빌리",
+        "en": "Shining Promise - Billy",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_InnerKnight.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_InnerKnight.webp"
+      },
+      {
+        "id": "30048",
+        "name": "「공역 수호자」",
+        "en": "Airspace Sentinel",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Sentinel.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Sentinel.webp"
+      },
+      {
+        "id": "30049",
+        "name": "탈피·아바루스",
+        "en": "Metamorphosed - Avarus",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_WingedAvarus.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_WingedAvarus.webp"
+      },
+      {
+        "id": "30050",
+        "name": "탈피·스콥스",
+        "en": "Metamorphosed - Scorpse",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_WingedChelonethid.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_WingedChelonethid.webp"
+      },
+      {
+        "id": "30051",
+        "name": "도플갱어·스타라이트·빌리",
+        "en": "Doppelganger - Starlight - Billy",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_InnerKnightSlime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_InnerKnightSlime.webp"
+      },
+      {
+        "id": "30052",
+        "name": "연옥을 누비는 자",
+        "en": "Infernal Revenant",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_SymbioticEtherealSinner.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_SymbioticEtherealSinner.webp"
+      },
+      {
+        "id": "30053",
+        "name": "우리딤",
+        "en": "Ulidim",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Stalker.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Stalker.webp"
+      },
+      {
+        "id": "30054",
+        "name": "「아레스」",
+        "en": "Ares",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_PcyHACMecha.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_PcyHACMecha.webp"
+      },
+      {
+        "id": "30055",
+        "name": "「정복자」",
+        "en": "Conqueror",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HACMecha.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HACMecha.webp"
+      },
+      {
+        "id": "30056",
+        "name": "탈피·체페슈",
+        "en": "Metamorphosed - Tepes",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_EvolvedTepes.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_EvolvedTepes.webp"
+      },
+      {
+        "id": "35001",
+        "name": "니네베",
+        "en": "Nineveh",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Nineveh.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Nineveh.webp"
+      },
+      {
+        "id": "40000",
+        "name": "태초의 악몽·「창조주」",
+        "en": "Primordial Nightmare - \"The Creator\"",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Vessel.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Vessel.webp"
+      },
+      {
+        "id": "40001",
+        "name": "고독한 불협의 노래·베스퍼",
+        "en": "Discordant Solo - Vesper",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Vesper.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Vesper.webp"
+      },
+      {
+        "id": "40002",
+        "name": "피의 청소부",
+        "en": "Sanguine Sweeper",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_GraymaneCenturion.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_GraymaneCenturion.webp"
+      },
+      {
+        "id": "40003",
+        "name": "레플리카·피의 청소부",
+        "en": "Rewritten - Sanguine Sweeper",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_ClonedBlackWolf.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_ClonedBlackWolf.webp"
+      },
+      {
+        "id": "40004",
+        "name": "태양의 잔불·파에톤",
+        "en": "Phaethon of the Scorched Horizon",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Pure.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Pure.webp"
+      },
+      {
+        "id": "40006",
+        "name": "기르타블리르",
+        "en": "Girtablullu",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Girtablu.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Girtablu.webp"
+      },
+      {
+        "id": "40007",
+        "name": "융합·태초의 악몽",
+        "en": "Integrated - Primordial Nightmare",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Vessel_HC.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Vessel_HC.webp"
+      },
+      {
+        "id": "40008",
+        "name": "기르타블리르·퇴행 변종",
+        "en": "Girtablullu - Stagnant Aberrant",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_GirReborn.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_GirReborn.webp"
+      },
+      {
+        "id": "40009",
+        "name": "융합·기르타블리르",
+        "en": "Integrated - Girtablullu",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Girtablu_HC.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Girtablu_HC.webp"
+      },
+      {
+        "id": "40010",
+        "name": "쿠사리쿠",
+        "en": "Kusarikku",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Larval.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Larval.webp"
+      },
+      {
+        "id": "40011",
+        "name": "융합·태양의 잔불",
+        "en": "Integrated - Scorched Horizon",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HoloMutant.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HoloMutant.webp"
+      },
+      {
+        "id": "40012",
+        "name": "「참월자」",
+        "en": "僭越者",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HollowVenger.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HollowVenger.webp"
+      },
+      {
+        "id": "40014",
+        "name": "융합·퇴행 변종",
+        "en": "Integrated - Stagnant Aberrant",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HoloGirReborn.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HoloGirReborn.webp"
+      },
+      {
+        "id": "40015",
+        "name": "융합·연옥을 누비는 자",
+        "en": "Integrated - Infernal Revenant",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_SymbioticEtherealSinner.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_SymbioticEtherealSinner.webp"
+      },
+      {
+        "id": "200014",
+        "name": "노토리우스·하티",
+        "en": "Notorious - Hati",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HatiBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HatiBoss.webp"
+      },
+      {
+        "id": "200015",
+        "name": "하티 리더·에너지형",
+        "en": "Hati Pack Leader — Energized",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HatiEnergized.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HatiEnergized.webp"
+      },
+      {
+        "id": "200034",
+        "name": "노토리우스·무장 하티",
+        "en": "Notorious - Armored Hati",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HatiArmoredBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HatiArmoredBoss.webp"
+      },
+      {
+        "id": "200072",
+        "name": "「실드 가드」",
+        "en": "Shielded Defender",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HeavyStrikerBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HeavyStrikerBoss.webp"
+      },
+      {
+        "id": "200073",
+        "name": "「실드 가드 Ω형」",
+        "en": "Shielded Defender Omega",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HeavyStrikerBossPro.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HeavyStrikerBossPro.webp"
+      },
+      {
+        "id": "200092",
+        "name": "특전 강습 폭파범",
+        "en": "Specialized Assault Bomber",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_TacticalAssaultGunner.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_TacticalAssaultGunner.webp"
+      },
+      {
+        "id": "200172",
+        "name": "주모자·지명수배 행동대원",
+        "en": "Troublemaker - Wanted Enforcer",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_ThugBulkyEnforcerBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_ThugBulkyEnforcerBoss.webp"
+      },
+      {
+        "id": "300005",
+        "name": "노토리우스·듀라한",
+        "en": "Notorious - Dullahan",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_DurahanBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_DurahanBoss.webp"
+      },
+      {
+        "id": "300015",
+        "name": "노토리우스·타나토스",
+        "en": "Notorious - Thanatos",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_DeathXIIIBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_DeathXIIIBoss.webp"
+      },
+      {
+        "id": "300022",
+        "name": "「가디언 Ⅲ형」",
+        "en": "Guardian MK III",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_GuardianBoss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_GuardianBoss.webp"
+      },
+      {
+        "id": "300041",
+        "name": "그레텔·에너지형",
+        "en": "Greta - Energized",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_BoringMachineRed.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_BoringMachineRed.webp"
+      },
+      {
+        "id": "300042",
+        "name": "그레텔·오버클럭형",
+        "en": "Greta - Overclocked",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_GretelOverclocked.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_GretelOverclocked.webp"
+      },
+      {
+        "id": "300051",
+        "name": "한스·에너지형",
+        "en": "Hans - Energized",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MaterialHandlerRed.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MaterialHandlerRed.webp"
+      },
+      {
+        "id": "300052",
+        "name": "한스·오버클럭형",
+        "en": "Hans - Overclocked",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HansOverclocked.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HansOverclocked.webp"
+      },
+      {
+        "id": "300061",
+        "name": "프라이데이·에너지형",
+        "en": "Friday - Energized",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_PileDriverRed.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_PileDriverRed.webp"
+      },
+      {
+        "id": "300062",
+        "name": "프라이데이·오버클럭형",
+        "en": "Friday - Overclocked",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_FridayOverclocked.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_FridayOverclocked.webp"
+      },
+      {
+        "id": "300071",
+        "name": "갓 태어난 죽음의 도살자",
+        "en": "Newborn Dead End Butcher",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Cottus.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Cottus.webp"
+      },
+      {
+        "id": "300072",
+        "name": "노토리우스·죽음의 도살자",
+        "en": "Notorious - Dead End Butcher",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_NotoriousDeadEndButcher.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_NotoriousDeadEndButcher.webp"
+      },
+      {
+        "id": "300081",
+        "name": "「티폰·슬러거」",
+        "en": "Typhon Slugger",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MetalGorillaPro.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MetalGorillaPro.webp"
+      },
+      {
+        "id": "300082",
+        "name": "자율 강습 유닛·「티폰·디스트로이어」",
+        "en": "Autonomous Assault Unit - Typhon Destroyer",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_TyphonDestroyer.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_TyphonDestroyer.webp"
+      },
+      {
+        "id": "300121",
+        "name": "노토리우스·마리오네트",
+        "en": "Notorious - Marionette",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_NotoriousMarionette.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_NotoriousMarionette.webp"
+      },
+      {
+        "id": "300211",
+        "name": "노토리우스·폼페이",
+        "en": "Notorious - Pompey",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_NotoriousPompey.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_NotoriousPompey.webp"
+      },
+      {
+        "id": "300301",
+        "name": "도플갱어·암연 징벌자",
+        "en": "Doppelganger - Abyssal Enforcer",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HugoVlad_Boss.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_HugoVlad_Boss.webp"
+      },
+      {
+        "id": "300371",
+        "name": "도플갱어·「변절자」",
+        "en": "Doppelganger - The Defector",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_IsoldeSlime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_IsoldeSlime.webp"
+      },
+      {
+        "id": "300372",
+        "name": "미아즈믹·도플갱어·「변절자」",
+        "en": "Miasmic - Doppelganger - The Defector",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaIsoldeSlime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaIsoldeSlime.webp"
+      },
+      {
+        "id": "300401",
+        "name": "도플갱어·코마노 마나토",
+        "en": "Doppelganger Komano Manato",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_NoranoEgo_Slime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_NoranoEgo_Slime.webp"
+      },
+      {
+        "id": "300402",
+        "name": "미아즈믹·코마노 마나토",
+        "en": "Miasmic Komano Manato",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaNoranoSlime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaNoranoSlime.webp"
+      },
+      {
+        "id": "930166",
+        "name": "체페슈",
+        "en": "Tepes",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Tepes.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Tepes.webp"
+      },
+      {
+        "id": "930169",
+        "name": "미아즈마 침식자·아바루스",
+        "en": "Miasma Ravager - Avarus",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Avarus.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_Avarus.webp"
+      },
+      {
+        "id": "930175",
+        "name": "미아즈믹·제인",
+        "en": "Miasmic - Jane",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaJaneSlime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaJaneSlime.webp"
+      },
+      {
+        "id": "930176",
+        "name": "미아즈믹·암연 징벌자",
+        "en": "Miasmic - Abyssal Enforcer",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaHugoSlime.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaHugoSlime.webp"
+      },
+      {
+        "id": "930178",
+        "name": "미아즈믹·트라키안",
+        "en": "Miasmic - Thracian",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MiasmaThracian.webp",
+        "weaknesses": [],
+        "localImage": "assets/bosses/zzz/Monster_MiasmaThracian.webp"
+      },
+      {
+        "id": "30016",
+        "name": "OfficialName_",
+        "en": "OfficialName_",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MazingerGoldenBomb.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_MazingerGoldenBomb.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "30057",
+        "name": "레플리카·트루비아",
+        "en": "Rewritten - Truvia",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HollowHereticsII.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_HollowHereticsII.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "30058",
+        "name": "「예언자」",
+        "en": "Prophet",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Outlander.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Outlander.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "30059",
+        "name": "도플갱어·카프카",
+        "en": "Doppelganger - Kafka",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Outlander_Slime.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Outlander_Slime.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "30060",
+        "name": "BriefName_Monster_AutonomousAssaultUnitStrider",
+        "en": "BriefName_Monster_AutonomousAssaultUnitStrider",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_AutonomousAssaultUnitStrider.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_AutonomousAssaultUnitStrider.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40013",
+        "name": "재탄생의 매듭",
+        "en": "Newborn Chain",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Transgressor.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Transgressor.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40016",
+        "name": "융합·사악한 어릿광대",
+        "en": "Integrated - Heretic Jester",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HereticJester_HC.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_HereticJester_HC.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40017",
+        "name": "융합·헤이토",
+        "en": "Integrated - Haytor",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Hayyot_HC.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Hayyot_HC.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40018",
+        "name": "융합·쿠사리쿠",
+        "en": "Integrated - Kusarikku",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Larval_EX.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Larval_EX.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40019",
+        "name": "미완의 매듭",
+        "en": "Incomplete Chain",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Usurper.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Usurper.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40020",
+        "name": "BriefName_Monster_Veritas",
+        "en": "BriefName_Monster_Veritas",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_Veritas.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_Veritas.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "40021",
+        "name": "BriefName_Monster_HollowHeretics",
+        "en": "BriefName_Monster_HollowHeretics",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_HollowHeretics.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_HollowHeretics.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "930170",
+        "name": "마신 황금 「Bangboo」",
+        "en": "Mecha Golden Bangboo",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_MazingerGoldenBomb.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_MazingerGoldenBomb.webp",
+        "weaknesses": []
+      }
+    ]
+  },
+  "versions": {
+    "hsr": "4.7.55",
+    "zzz": "3.5.1+21067791"
+  },
+  "checkedAt": {
+    "hsr": "2026-12-06T11:48:26.041Z",
+    "zzz": "2026-12-06T11:48:26.049Z"
+  }
+}
