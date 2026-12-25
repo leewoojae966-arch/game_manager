@@ -2704,6 +2704,133 @@
           "Wind"
         ],
         "localImage": "assets/bosses/hsr/Monster_8034010.webp"
+      },
+      {
+        "id": "3024024",
+        "name": "재가 가시지 않은 야광충",
+        "en": "Enduring Embers Glowfly",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024020.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_3024020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Wind",
+          "Imaginary"
+        ]
+      },
+      {
+        "id": "5023024",
+        "name": "포식의 신의 후손",
+        "en": "God-Devourer Scion",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023020.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5023020.webp",
+        "weaknesses": [
+          "Fire"
+        ]
+      },
+      {
+        "id": "5024020",
+        "name": "종국•포식의 신의 후예",
+        "en": "Finale: God-Devourer Offspring",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5024020.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_5024020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ]
+      },
+      {
+        "id": "6013010",
+        "name": "방황하는 녹음기사",
+        "en": "Lost Recordist",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6013010.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6013010.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Quantum"
+        ]
+      },
+      {
+        "id": "6014010",
+        "name": "종국•방황하는 녹음기사",
+        "en": "Finale: Lost Recordist",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6014010.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6014010.webp",
+        "weaknesses": [
+          "Fire",
+          "Wind",
+          "Quantum"
+        ]
+      },
+      {
+        "id": "6023010",
+        "name": "박동의 거짓 심장",
+        "en": "Pulsing False-Heart",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6023010.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6023010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ]
+      },
+      {
+        "id": "6023020",
+        "name": "만가의 오른발",
+        "en": "Dextral Claw of Dirge",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6023020.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6023020.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ]
+      },
+      {
+        "id": "6023030",
+        "name": "야상곡의 왼발",
+        "en": "Sinistral Claw of Nocturne",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6023030.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6023030.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ]
+      },
+      {
+        "id": "6024010",
+        "name": "「신년 괴수」",
+        "en": "\"Nian Beast\"",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6024010.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_6024010.webp",
+        "weaknesses": [
+          "Fire",
+          "Ice",
+          "Thunder"
+        ]
+      },
+      {
+        "id": "8003062",
+        "name": "오고 있는 괴물들",
+        "en": "Wayward Monsters",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_Unknown.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_Unknown.webp",
+        "weaknesses": []
+      },
+      {
+        "id": "8034020",
+        "name": "「10인의 스톤하트」 착취의 단백석",
+        "en": "Ten Stonehearts: Opal of Usury",
+        "image": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8034020.webp",
+        "localImage": "https://static.nanoka.cc/assets/hsr/monsterfigure/Monster_8034020.webp",
+        "weaknesses": [
+          "Physical",
+          "Fire",
+          "Imaginary"
+        ]
       }
     ],
     "zzz": [
@@ -3566,11 +3693,11 @@
     ]
   },
   "versions": {
-    "hsr": "4.8",
+    "hsr": "4.8.51",
     "zzz": "3.5.3+21449960"
   },
   "checkedAt": {
-    "hsr": "2026-12-24T04:09:06.095Z",
-    "zzz": "2026-12-24T04:09:06.194Z"
+    "hsr": "2026-12-25T04:11:16.925Z",
+    "zzz": "2026-12-25T04:11:17.024Z"
   }
 }
