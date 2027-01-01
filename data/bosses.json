@@ -3689,15 +3689,23 @@
         "image": "https://static.nanoka.cc/assets/zzz/Monster_MazingerGoldenBomb.webp",
         "localImage": "https://static.nanoka.cc/assets/zzz/Monster_MazingerGoldenBomb.webp",
         "weaknesses": []
+      },
+      {
+        "id": "30062",
+        "name": "융합·록스프링",
+        "en": "Integrated - Lockspring",
+        "image": "https://static.nanoka.cc/assets/zzz/Monster_BlackMazingerGoldenBomb.webp",
+        "localImage": "https://static.nanoka.cc/assets/zzz/Monster_BlackMazingerGoldenBomb.webp",
+        "weaknesses": []
       }
     ]
   },
   "versions": {
     "hsr": "4.8.52",
-    "zzz": "3.5.3+21449960"
+    "zzz": "3.5.12+21711007"
   },
   "checkedAt": {
-    "hsr": "2026-12-31T04:11:14.269Z",
-    "zzz": "2026-12-31T04:11:14.386Z"
+    "hsr": "2027-01-01T04:14:01.213Z",
+    "zzz": "2027-01-01T04:14:01.336Z"
   }
 }
